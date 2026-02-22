@@ -1,0 +1,1 @@
+export type RenderJobStatus = "pending" | "failed" | "process" | "completed"
